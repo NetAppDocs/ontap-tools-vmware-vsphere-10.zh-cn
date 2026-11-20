@@ -19,7 +19,7 @@ summary: 移除 ONTAP tools 部署后，请删除未使用的 FlexVol 卷，以�
 如果部署使用 iSCSI，请同时删除 igroup。
 
 . 获取FlexVol卷的列表。_kubectl 描述持久卷 | grep internalName | awk -F'=' '{print $2}'_
-. 从vCenter Server中删除VM。请参阅 https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/8-0/vsphere-virtual-machine-administration-guide-8-0/managing-virtual-machinesvsphere-vm-admin/adding-and-removing-virtual-machinesvsphere-vm-admin.html#GUID-376174FE-F936-4BE4-B8C2-48EED42F110B-en["删除并重新注册VM和VM模板"]。
+. 从 vCenter 服务器中删除虚拟机。请参阅 https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/9-0/vsphere-virtual-machine-administration/managing-virtual-machines/adding-and-removing-virtual-machines.html["删除并重新注册VM和VM模板"]。
 . 删除FlexVol卷。参考 https://docs.netapp.com/us-en/ontap/volumes/delete-flexvol-task.html["删除 FlexVol 卷"]。在 CLI 命令中输入确切的FlexVol volume名称以删除卷。
 . 对于 iSCSI 部署，请从 ONTAP 存储后端删除 SAN igroup。请参阅 https://docs.netapp.com/us-en/ontap/san-admin/manage-san-initiators-task.html["查看和管理SAN启动程序和igroup"]。
 

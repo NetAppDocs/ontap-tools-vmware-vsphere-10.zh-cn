@@ -16,7 +16,7 @@ summary: 正常终止 ONTAP tools for VMware vSphere 部署。
 .步骤
 . 从适用于VMware vSphere托管的数据存储库的ONTAP工具中删除或移动所有虚拟机。
 +
-** 要删除虚拟机、请参见 https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/8-0/vsphere-virtual-machine-administration-guide-8-0/managing-virtual-machinesvsphere-vm-admin/adding-and-removing-virtual-machinesvsphere-vm-admin.html#GUID-376174FE-F936-4BE4-B8C2-48EED42F110B-en["删除并重新注册VM和VM模板"]
+** 要删除虚拟机，请参见 https://techdocs.broadcom.com/us/en/vmware-cis/vsphere/vsphere/9-0/vsphere-virtual-machine-administration/managing-virtual-machines/adding-and-removing-virtual-machines.html["删除并重新注册VM和VM模板"]
 ** 要将它们移动到非托管数据存储区，请参阅 https://techdocs.broadcom.com/["Broadcom 技术文档"]以了解有关使用 Storage vMotion 迁移虚拟机的信息
 
 

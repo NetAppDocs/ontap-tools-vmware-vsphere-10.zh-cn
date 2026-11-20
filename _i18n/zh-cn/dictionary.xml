@@ -1036,10 +1036,8 @@ sudo rke2-uninstall.sh (所有VM)。</block>
   <block id="413560adb5f032ce013265b1080e4df5" category="list-text">选择计算机资源，然后选择*Next*。(可选)选中*自动启动已部署的VM*复选框。</block>
   <block id="fc670824c9b9087edaedbd8931be914a" category="doc">删除FlexVol卷</block>
   <block id="fde79a3ad6359be293ba5687504ff1e1" category="inline-link">删除并重新注册VM和VM模板</block>
-  <block id="0e430f76e438c52f413b9c67136dbe04" category="list-text">从vCenter Server中删除VM。请参阅<block ref="c16fb322315174fa2c9720c74541cf45" category="inline-link-rx"></block>。</block>
   <block id="23829b8d6575f7cd3e20a5e92b475a9e" category="doc">卸载适用于VMware vSphere的ONTAP工具</block>
   <block id="82a00fc1c0ae6d437f6d942c64bee898" category="list-text">从适用于VMware vSphere托管的数据存储库的ONTAP工具中删除或移动所有虚拟机。</block>
-  <block id="4ad237c48098cfd8973e73475bded403" category="list-text">要删除虚拟机、请参见<block ref="c16fb322315174fa2c9720c74541cf45" category="inline-link-rx"></block></block>
   <block id="cdb9fe2a322209ab095ba01e8388697d" category="list-text">从VMware Live Site Recovery中删除SRA适配器：</block>
   <block id="1435a5cf1efdb19e83d0f140a2ca4f4f" category="list-text">以管理员身份使用端口5480登录到VMware Live Site Recovery设备管理界面。</block>
   <block id="2ec2edd0a7db2ac9b3f23b9db6dda124" category="list-text">选择相应的SRA卡，然后从下拉菜单中选择*Delete*。</block>
@@ -3237,4 +3235,6 @@ sudo rke2-uninstall.sh (所有VM)。</block>
   <block id="ace000412a4686f2d39bcff385c7f9a9" category="paragraph">是的。ONTAP 工具提供用于自动化的 REST API，独立于 ONTAP 集群 REST API。API 访问使用 ONTAP 工具 IP 地址和端口 8443；使用 ONTAP 工具管理器凭据进行身份验证以获取访问令牌，然后在<block ref="27e609fa34c63bdd66a44eac9027c817" prefix=" " category="inline-code"></block>标头中发送令牌。长时间运行的操作可以异步运行，并返回要监视的作业。请参阅 <block ref="d6e36bb958210663cc4b017ad9ad5fc2" category="inline-link-macro-rx"></block> 和 <block ref="e80b3414f41f200b08ca92f57c0602dd" category="inline-link-macro-rx"></block> 以开始使用。</block>
   <block id="cb0bf506e37053e61b7bc79a19047980" category="admonition">SVM 用户不支持扇出保护。除了 AutomatedFailOverDuplex 关系之外，扇出保护还需要异步关系，并且 ONTAP 工具不支持为使用 SVM 用户凭据添加的存储后端创建异步保护。</block>
   <block id="f12b92f1d5668f1f94a0ad1f11f6cfe8" category="list-text"><block ref="c3933049d26fccba0396e7760f0fba06" prefix="" category="inline-code"></block></block>
+  <block id="885d21dec9edfd9e47c0de1b52512a21" category="list-text">从 vCenter 服务器中删除虚拟机。请参阅<block ref="f91a993b6f6c788bbf2a6ee8baba0206" category="inline-link-rx"></block>。</block>
+  <block id="6e0fe697d4f7df604cb13a3a0b92121e" category="list-text">要删除虚拟机，请参见<block ref="f91a993b6f6c788bbf2a6ee8baba0206" category="inline-link-rx"></block></block>
 </blocks>
