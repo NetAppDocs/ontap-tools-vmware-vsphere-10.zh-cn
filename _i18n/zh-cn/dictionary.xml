@@ -1904,7 +1904,6 @@ sudo rke2-uninstall.sh (所有VM)。</block>
   <block id="dbabfcb48125f6c3a069313029fdada8" category="list-text">有关详细信息，请参见 VMware 文档：</block>
   <block id="381b5a0822c9882ced35624a3338ea81" category="inline-link">不同解决方案路径的 vSphere 证书要求</block>
   <block id="bab39c0d7f700e0dbd68e4761a2c9ac4" category="inline-link">替换 vCenter 计算机 SSL 证书自定义证书颁发机构签名的证书</block>
-  <block id="81c3c30e39dc6db9cf179ead4dc53c00" category="list-text"><block ref="81c3c30e39dc6db9cf179ead4dc53c00" category="inline-link-rx"></block></block>
   <block id="4ce004ede8d7c5a94bcc602e81d0dd46" category="inline-link">错误：使用者备用名称 (SAN) 字段不包含 PNID。请提供有效证书</block>
   <block id="e124d9a97cf59877517198f1cf0f104c" category="list-text"><block ref="e124d9a97cf59877517198f1cf0f104c" category="inline-link-rx"></block></block>
   <block id="608710d42ef8659d2d9da02848081770" category="paragraph">使用上一步中从迁移作业返回的"id"值。作业完成后，在作业响应中查看迁移报告。</block>
@@ -3237,4 +3236,5 @@ sudo rke2-uninstall.sh (所有VM)。</block>
   <block id="f12b92f1d5668f1f94a0ad1f11f6cfe8" category="list-text"><block ref="c3933049d26fccba0396e7760f0fba06" prefix="" category="inline-code"></block></block>
   <block id="885d21dec9edfd9e47c0de1b52512a21" category="list-text">从 vCenter 服务器中删除虚拟机。请参阅<block ref="f91a993b6f6c788bbf2a6ee8baba0206" category="inline-link-rx"></block>。</block>
   <block id="6e0fe697d4f7df604cb13a3a0b92121e" category="list-text">要删除虚拟机，请参见<block ref="f91a993b6f6c788bbf2a6ee8baba0206" category="inline-link-rx"></block></block>
+  <block id="4694fee56714924393612e90d5b5962f" category="list-text"><block ref="4694fee56714924393612e90d5b5962f" category="inline-link-rx"></block></block>
 </blocks>
